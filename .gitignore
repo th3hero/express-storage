@@ -31,8 +31,6 @@ node_modules/
 *.tgz
 
 # Environment files
-.env
-.env.*
 !.env.example
 
 # Credential files
@@ -44,7 +42,6 @@ test-uploads/
 test-*-uploads/
 
 # IDE
-.vscode/
 .idea/
 
 # Optional caches
@@ -52,3 +49,4 @@ test-*-uploads/
 branch_structure.json
 temp_auto_push.bat
 temp_interactive_push.bat
+config.bat
